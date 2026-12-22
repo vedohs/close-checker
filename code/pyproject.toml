@@ -1,0 +1,16 @@
+# The close-checker runs on the Python standard library alone; its tests add Hypothesis and its eval adds Inspect.
+
+[project]
+name = "close-checker"
+version = "0.1.0"
+description = "A rules engine that closes one synthetic nonprofit's books to the cent, with the generator and answer key that test it."
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["hypothesis"]
+eval = ["inspect-ai"]
+
+[tool.uv]
+package = false
+default-groups = ["dev", "eval"]
